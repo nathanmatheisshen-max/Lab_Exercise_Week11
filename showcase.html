@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Portal - Mobile App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/stylehome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-xl navbar-light bg-white sticky-top shadow-sm py-3">
+            <div class="container-fluid px-4">
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-xl-center">
+                        <li class="nav-item"><a class="nav-link" href="welcome.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="showcase.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="form.html">Make Booking</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="showcase" class="page-section"></section>
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                    <header class="mb-4 text-center">
+                        <h2 class="h4 fw-bold text-primary">Showcase</h2>
+                        <p class="text-muted small">Hover to pause, click thumbnails to navigate.</p>
+                    </header>
+
+                    <div id="demoCarousel" class="carousel slide carousel-demo" data-bs-ride="carousel">
+                        <div class="carousel-inner shadow-sm rounded">
+                            <div class="carousel-item active">
+                                <img src="IMG/Langkawi.jpg" class="d-block w-100" alt="Database">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Langkawi</h5>
+                                    <p>Langkawi is a top-tier tropical getaway because it balances rugged nature with
+                                        easy, duty-free living.</p>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="IMG/Pulaupangkor.jpg" class="d-block w-100" alt="JS Interactivity">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Pulau Pangkor</h5>
+                                    <p>Pulau Pangkor is more "local".Pangkor is for a laid-back, authentic fishing
+                                        village vibe</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="IMG/Cameron Highlands.jpg" class="d-block w-100" alt="JS Interactivity">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                                    <h5>Cameron Highlands</h5>
+                                    <p>Cameron Highlands is Malaysia's premier hill station, offering a completely
+                                        different experience from the tropical beaches of Langkawi or Pangkor. It is
+                                        defined by its cool, misty climate, vast tea plantations, and colonial charm.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#demoCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#demoCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="progress mt-3" style="height:6px;">
+                        <div id="carouselProgress"
+                            class="progress-bar progress-bar-striped progress-bar-animated bg-info" style="width:0%">
+                        </div>
+                    </div>
+
+                    <div class="thumbs d-flex justify-content-center gap-2 mt-4">
+                        <img src="IMG/Langkawi.jpg" class="img-thumbnail active-thumb" data-slide-to="0">
+                        <img src="IMG/Pulaupangkor.jpg" class="img-thumbnail" data-slide-to="1">
+                        <img src="IMG/Cameron Highlands.jpg" class="img-thumbnail" data-slide-to="2">
+                    </div>
+                </div>
+            </div>
+            </section>
+
+
+            <button onclick="topFunction()" id="btnTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+            <script src="https://cdn.jsdelivr.net"></script>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+    </main>
+    <script src="js/scripthome.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <script src="https://cdn.jsdelivr.net"></script>
+
+
+</body>
+
+</html>
